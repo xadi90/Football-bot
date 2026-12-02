@@ -1,0 +1,6 @@
+{
+  "name": "Auto Penalty Bot",
+  "description": "Android Kotlin & Jetpack Compose Penalty Shootout Automation Bot with Computer Vision, Accessibility Gesture Dispatch, and Live Vision Simulator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

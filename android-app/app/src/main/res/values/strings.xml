@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Auto Penalty Bot</string>
+    <string name="accessibility_service_label">Auto Penalty Bot Gesture Engine</string>
+    <string name="accessibility_service_description">Performs authorized upward swipe gestures during penalty shootout gameplay based on live screen analysis. You can disable this service at any time in Android Accessibility Settings.</string>
+    <string name="capture_notification_channel_id">penalty_bot_capture_channel</string>
+    <string name="capture_notification_channel_name">Screen Capture &amp; Bot Status</string>
+</resources>
